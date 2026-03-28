@@ -1,0 +1,20 @@
+* {
+  margin: 80px 88px;
+  padding: 88px 80px;
+}
+:root {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+body {
+  background-color: #F5F4F0;
+  background-size: 1120px;
+}
+#page {
+  max-width: 800px;
+  margin: 88px auto;
+  padding: 20px;
+}
